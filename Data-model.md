@@ -157,3 +157,6 @@ Total size: 308b
 4. Выбор всех птиц
     
     db.collection.find({ })
+5. Просмотр ареала птиц конкретного вида
+
+    db.collection.find({place: {type: "Сорока"}})
