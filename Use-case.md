@@ -1,6 +1,6 @@
 # Макет
-https://github.com/moevm/nosql2h20-birds-neo4j/blob/cdcffd989bca6336f125360c10673dbf407f5ea5/usecase/images/Birds.png?raw=true
 ![](https://github.com/moevm/nosql2h20-birds-neo4j/blob/cdcffd989bca6336f125360c10673dbf407f5ea5/usecase/images/Birds.png?raw=true)
+Макет в высоком разрешении: https://github.com/moevm/nosql2h20-birds-neo4j/blob/cdcffd989bca6336f125360c10673dbf407f5ea5/usecase/images/Birds.png?raw=true
 # Сценарий использования
 ## Основной сценарий: «Добавление птицы в базу данных»
 
